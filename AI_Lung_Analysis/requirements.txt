@@ -1,6 +1,6 @@
 streamlit
-opencv-python
 numpy
 pandas
 matplotlib
+opencv-python-headless
 scikit-learn
